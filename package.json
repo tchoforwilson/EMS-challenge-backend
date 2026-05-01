@@ -1,0 +1,27 @@
+{
+  "name": "ems-backend",
+  "version": "1.0.0",
+  "description": "This is the backend of the ems challenge",
+  "license": "MIT",
+  "author": "LAC-DOH-WILSON TCHOFOR",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "cross-env NODE_ENV=development nodemon index.js",
+    "test": "cross-env NODE_ENV=test jest --coverage"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "lodash": "^4.18.1",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14",
+    "sequelize": "^6.37.8",
+    "sharp": "^0.34.5",
+    "xss": "^1.0.15"
+  }
+}
