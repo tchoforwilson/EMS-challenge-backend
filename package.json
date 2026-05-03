@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node index.js",
     "dev": "cross-env NODE_ENV=development nodemon index.js",
-    "test": "cross-env NODE_ENV=test jest --coverage"
+    "test": "cross-env NODE_ENV=test jest --coverage",
+    "seed": "sequelize-cli db:seed:all"
   },
   "dependencies": {
     "cors": "^2.8.6",
@@ -25,5 +26,8 @@
     "sequelize": "^6.37.8",
     "sharp": "^0.34.5",
     "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "sequelize-cli": "^6.6.5"
   }
 }

@@ -7,7 +7,7 @@ const DatabaseConfig = {
   port: process.env.DATABASE_PORT,
   password: process.env.DATABASE_PASSWORD,
   database: process.env.DATABASE,
-  dialect: process.env.DIALECT,
+  dialect: "mysql",
   pool: {
     max: 8,
     min: 0,
